@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:44:16.983667+00:00",
+  "generated_at": "2026-12-08T04:18:39.160884+00:00",
   "window_days": 7,
   "updated_count": 12,
   "blogs": [
@@ -16,64 +16,10 @@
         "Engineering"
       ],
       "status": "updated",
-      "posts_this_week": 16,
-      "latest_title": "Week Progress",
-      "latest_url": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "latest_date": "2026-11-30"
-    },
-    {
-      "name": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog",
-      "feed": "https://huggingface.co/blog/feed.xml",
-      "category": "开源生态",
-      "quality": 94,
-      "description": "开源模型、数据集、推理优化和社区研究的高频技术文章。",
-      "tags": [
-        "Open Source",
-        "Models",
-        "Tools"
-      ],
-      "status": "updated",
-      "posts_this_week": 10,
-      "latest_title": "State of Open Source on Hugging Face: Fall 2026",
-      "latest_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "latest_date": "2026-11-30"
-    },
-    {
-      "name": "Latent Space",
-      "url": "https://www.latent.space/",
-      "feed": "https://www.latent.space/feed",
-      "category": "AI 工程",
-      "quality": 91,
-      "description": "面向 AI 工程师的访谈与技术分析，关注工具链、智能体和基础设施。",
-      "tags": [
-        "AI Engineering",
-        "Agents",
-        "Infra"
-      ],
-      "status": "updated",
-      "posts_this_week": 9,
-      "latest_title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-      "latest_url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
-      "latest_date": "2026-11-30"
-    },
-    {
-      "name": "NVIDIA Technical Blog",
-      "url": "https://developer.nvidia.com/blog/",
-      "feed": "https://developer.nvidia.com/blog/feed/",
-      "category": "AI 工程",
-      "quality": 90,
-      "description": "GPU、推理、训练优化和加速计算的深度技术实践。",
-      "tags": [
-        "GPU",
-        "Inference",
-        "Performance"
-      ],
-      "status": "updated",
-      "posts_this_week": 6,
-      "latest_title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-      "latest_url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
-      "latest_date": "2026-11-30"
+      "posts_this_week": 22,
+      "latest_title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "latest_url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "latest_date": "2026-12-07"
     },
     {
       "name": "OpenAI Research",
@@ -88,10 +34,100 @@
         "Safety"
       ],
       "status": "updated",
+      "posts_this_week": 14,
+      "latest_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "latest_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "latest_date": "2026-12-05"
+    },
+    {
+      "name": "Latent Space",
+      "url": "https://www.latent.space/",
+      "feed": "https://www.latent.space/feed",
+      "category": "AI 工程",
+      "quality": 91,
+      "description": "面向 AI 工程师的访谈与技术分析，关注工具链、智能体和基础设施。",
+      "tags": [
+        "AI Engineering",
+        "Agents",
+        "Infra"
+      ],
+      "status": "updated",
+      "posts_this_week": 12,
+      "latest_title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "latest_url": "https://latent.space/p/multiply/",
+      "latest_date": "2026-12-07"
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "category": "AI 工程",
+      "quality": 90,
+      "description": "GPU、推理、训练优化和加速计算的深度技术实践。",
+      "tags": [
+        "GPU",
+        "Inference",
+        "Performance"
+      ],
+      "status": "updated",
+      "posts_this_week": 12,
+      "latest_title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "latest_url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "latest_date": "2026-12-04"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "feed": "https://huggingface.co/blog/feed.xml",
+      "category": "开源生态",
+      "quality": 94,
+      "description": "开源模型、数据集、推理优化和社区研究的高频技术文章。",
+      "tags": [
+        "Open Source",
+        "Models",
+        "Tools"
+      ],
+      "status": "updated",
+      "posts_this_week": 8,
+      "latest_title": "Harness Adapters for All, Now!",
+      "latest_url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "latest_date": "2026-12-07"
+    },
+    {
+      "name": "Gradient Flow",
+      "url": "https://gradientflow.com/",
+      "feed": "https://gradientflow.com/feed/",
+      "category": "产业与研究",
+      "quality": 88,
+      "description": "AI、数据与软件系统的研究型产业分析和专家访谈。",
+      "tags": [
+        "Data",
+        "Enterprise",
+        "Research"
+      ],
+      "status": "updated",
       "posts_this_week": 5,
-      "latest_title": "Netomi unlocks the agentic web for the enterprise",
-      "latest_url": "https://openai.com/business/customer-stories/netomi-2026",
-      "latest_date": "2026-11-30"
+      "latest_title": "The AI Agents People Use at Home Are Showing Up at Work",
+      "latest_url": "https://gradientflow.com/personal-agents-enterprise-work/",
+      "latest_date": "2026-12-07"
+    },
+    {
+      "name": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/",
+      "feed": "https://bair.berkeley.edu/blog/feed.xml",
+      "category": "研究机构",
+      "quality": 96,
+      "description": "伯克利 AI 研究实验室的前沿成果解析，涵盖机器人、学习与基础模型。",
+      "tags": [
+        "Academic",
+        "Robotics",
+        "ML"
+      ],
+      "status": "updated",
+      "posts_this_week": 4,
+      "latest_title": "Fantastic ML Discoveries and Where to Find Them",
+      "latest_url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "latest_date": "2026-12-05"
     },
     {
       "name": "Allen AI",
@@ -106,10 +142,46 @@
         "Science"
       ],
       "status": "updated",
-      "posts_this_week": 3,
-      "latest_title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "latest_url": "https://allenai.org/blog/olmicro",
-      "latest_date": "2026-11-30"
+      "posts_this_week": 4,
+      "latest_title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
+      "latest_url": "https://allenai.org/blog/weather-downscaling",
+      "latest_date": "2026-12-07"
+    },
+    {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/discover/blog/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "category": "前沿实验室",
+      "quality": 98,
+      "description": "前沿模型、强化学习、科学智能和 AI 安全研究的官方发布。",
+      "tags": [
+        "Frontier",
+        "Science",
+        "Safety"
+      ],
+      "status": "updated",
+      "posts_this_week": 2,
+      "latest_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "latest_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "latest_date": "2026-12-01"
+    },
+    {
+      "name": "Interconnects",
+      "url": "https://www.interconnects.ai/",
+      "feed": "https://www.interconnects.ai/feed",
+      "category": "产业与研究",
+      "quality": 95,
+      "description": "Nathan Lambert 对开源模型、训练方法与前沿实验室动态的深度分析。",
+      "tags": [
+        "Open Models",
+        "Training",
+        "Policy"
+      ],
+      "status": "updated",
+      "posts_this_week": 2,
+      "latest_title": "RSI's human factors",
+      "latest_url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "latest_date": "2026-12-07"
     },
     {
       "name": "Google Research",
@@ -125,63 +197,9 @@
       ],
       "status": "updated",
       "posts_this_week": 2,
-      "latest_title": "Bringing climate risk into focus with GenFocal",
-      "latest_url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-      "latest_date": "2026-11-30"
-    },
-    {
-      "name": "Gradient Flow",
-      "url": "https://gradientflow.com/",
-      "feed": "https://gradientflow.com/feed/",
-      "category": "产业与研究",
-      "quality": 88,
-      "description": "AI、数据与软件系统的研究型产业分析和专家访谈。",
-      "tags": [
-        "Data",
-        "Enterprise",
-        "Research"
-      ],
-      "status": "updated",
-      "posts_this_week": 2,
-      "latest_title": "What Is an Agent Data Runtime?",
-      "latest_url": "https://gradientflow.com/what-is-an-agent-data-runtime/",
-      "latest_date": "2026-11-25"
-    },
-    {
-      "name": "Google DeepMind",
-      "url": "https://deepmind.google/discover/blog/",
-      "feed": "https://deepmind.google/blog/rss.xml",
-      "category": "前沿实验室",
-      "quality": 98,
-      "description": "前沿模型、强化学习、科学智能和 AI 安全研究的官方发布。",
-      "tags": [
-        "Frontier",
-        "Science",
-        "Safety"
-      ],
-      "status": "updated",
-      "posts_this_week": 1,
-      "latest_title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "latest_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "latest_date": "2026-11-24"
-    },
-    {
-      "name": "Interconnects",
-      "url": "https://www.interconnects.ai/",
-      "feed": "https://www.interconnects.ai/feed",
-      "category": "产业与研究",
-      "quality": 95,
-      "description": "Nathan Lambert 对开源模型、训练方法与前沿实验室动态的深度分析。",
-      "tags": [
-        "Open Models",
-        "Training",
-        "Policy"
-      ],
-      "status": "updated",
-      "posts_this_week": 1,
-      "latest_title": "My recent talks on the state of post-training & open models",
-      "latest_url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-      "latest_date": "2026-11-30"
+      "latest_title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "latest_url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "latest_date": "2026-12-04"
     },
     {
       "name": "Import AI",
@@ -197,27 +215,9 @@
       ],
       "status": "updated",
       "posts_this_week": 1,
-      "latest_title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-      "latest_url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
-      "latest_date": "2026-11-30"
-    },
-    {
-      "name": "One Useful Thing",
-      "url": "https://www.oneusefulthing.org/",
-      "feed": "https://www.oneusefulthing.org/feed",
-      "category": "应用与思考",
-      "quality": 90,
-      "description": "Ethan Mollick 以实验和案例研究 AI 对工作、教育与组织的真实影响。",
-      "tags": [
-        "Work",
-        "Education",
-        "Adoption"
-      ],
-      "status": "updated",
-      "posts_this_week": 1,
-      "latest_title": "The Organizational AI Gap",
-      "latest_url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-      "latest_date": "2026-11-30"
+      "latest_title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+      "latest_url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "latest_date": "2026-12-07"
     },
     {
       "name": "Lilian Weng",
@@ -254,24 +254,6 @@
       "latest_title": "Common pitfalls when building generative AI applications",
       "latest_url": "https://huyenchip.com//2025/01/16/ai-engineering-pitfalls.html",
       "latest_date": "2025-01-16"
-    },
-    {
-      "name": "BAIR Blog",
-      "url": "https://bair.berkeley.edu/blog/",
-      "feed": "https://bair.berkeley.edu/blog/feed.xml",
-      "category": "研究机构",
-      "quality": 96,
-      "description": "伯克利 AI 研究实验室的前沿成果解析，涵盖机器人、学习与基础模型。",
-      "tags": [
-        "Academic",
-        "Robotics",
-        "ML"
-      ],
-      "status": "quiet",
-      "posts_this_week": 0,
-      "latest_title": "BAIR at CoRL 2026",
-      "latest_url": "http://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
-      "latest_date": "2026-11-09"
     },
     {
       "name": "Eugene Yan",
@@ -362,6 +344,24 @@
       "latest_title": "After Orthogonality: Virtue-Ethical Agency and AI Alignment",
       "latest_url": "https://thegradient.pub/virtue-ethics-ai-alignment/",
       "latest_date": "2026-02-18"
+    },
+    {
+      "name": "One Useful Thing",
+      "url": "https://www.oneusefulthing.org/",
+      "feed": "https://www.oneusefulthing.org/feed",
+      "category": "应用与思考",
+      "quality": 90,
+      "description": "Ethan Mollick 以实验和案例研究 AI 对工作、教育与组织的真实影响。",
+      "tags": [
+        "Work",
+        "Education",
+        "Adoption"
+      ],
+      "status": "quiet",
+      "posts_this_week": 0,
+      "latest_title": "The Organizational AI Gap",
+      "latest_url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "latest_date": "2026-11-30"
     }
   ]
 }
