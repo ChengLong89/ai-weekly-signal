@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T04:18:39.160884+00:00",
+  "generated_at": "2026-12-15T11:58:56.255087+00:00",
   "window_days": 7,
-  "updated_count": 12,
+  "updated_count": 13,
   "blogs": [
     {
       "name": "Simon Willison",
@@ -16,10 +16,10 @@
         "Engineering"
       ],
       "status": "updated",
-      "posts_this_week": 22,
-      "latest_title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "latest_url": "https://simonwillison.net/2026/Dec/7/llm/",
-      "latest_date": "2026-12-07"
+      "posts_this_week": 23,
+      "latest_title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "latest_url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "latest_date": "2026-12-14"
     },
     {
       "name": "OpenAI Research",
@@ -34,46 +34,10 @@
         "Safety"
       ],
       "status": "updated",
-      "posts_this_week": 14,
-      "latest_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "latest_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "latest_date": "2026-12-05"
-    },
-    {
-      "name": "Latent Space",
-      "url": "https://www.latent.space/",
-      "feed": "https://www.latent.space/feed",
-      "category": "AI 工程",
-      "quality": 91,
-      "description": "面向 AI 工程师的访谈与技术分析，关注工具链、智能体和基础设施。",
-      "tags": [
-        "AI Engineering",
-        "Agents",
-        "Infra"
-      ],
-      "status": "updated",
-      "posts_this_week": 12,
-      "latest_title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
-      "latest_url": "https://latent.space/p/multiply/",
-      "latest_date": "2026-12-07"
-    },
-    {
-      "name": "NVIDIA Technical Blog",
-      "url": "https://developer.nvidia.com/blog/",
-      "feed": "https://developer.nvidia.com/blog/feed/",
-      "category": "AI 工程",
-      "quality": 90,
-      "description": "GPU、推理、训练优化和加速计算的深度技术实践。",
-      "tags": [
-        "GPU",
-        "Inference",
-        "Performance"
-      ],
-      "status": "updated",
-      "posts_this_week": 12,
-      "latest_title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
-      "latest_url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-      "latest_date": "2026-12-04"
+      "posts_this_week": 17,
+      "latest_title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "latest_url": "https://openai.com/index/norad-tracks-santa-2026",
+      "latest_date": "2026-12-14"
     },
     {
       "name": "Hugging Face Blog",
@@ -88,10 +52,46 @@
         "Tools"
       ],
       "status": "updated",
-      "posts_this_week": 8,
-      "latest_title": "Harness Adapters for All, Now!",
-      "latest_url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "latest_date": "2026-12-07"
+      "posts_this_week": 11,
+      "latest_title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "latest_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "latest_date": "2026-12-14"
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "category": "AI 工程",
+      "quality": 90,
+      "description": "GPU、推理、训练优化和加速计算的深度技术实践。",
+      "tags": [
+        "GPU",
+        "Inference",
+        "Performance"
+      ],
+      "status": "updated",
+      "posts_this_week": 10,
+      "latest_title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+      "latest_url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+      "latest_date": "2026-12-14"
+    },
+    {
+      "name": "Latent Space",
+      "url": "https://www.latent.space/",
+      "feed": "https://www.latent.space/feed",
+      "category": "AI 工程",
+      "quality": 91,
+      "description": "面向 AI 工程师的访谈与技术分析，关注工具链、智能体和基础设施。",
+      "tags": [
+        "AI Engineering",
+        "Agents",
+        "Infra"
+      ],
+      "status": "updated",
+      "posts_this_week": 9,
+      "latest_title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "latest_url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "latest_date": "2026-12-15"
     },
     {
       "name": "Gradient Flow",
@@ -107,45 +107,9 @@
       ],
       "status": "updated",
       "posts_this_week": 5,
-      "latest_title": "The AI Agents People Use at Home Are Showing Up at Work",
-      "latest_url": "https://gradientflow.com/personal-agents-enterprise-work/",
-      "latest_date": "2026-12-07"
-    },
-    {
-      "name": "BAIR Blog",
-      "url": "https://bair.berkeley.edu/blog/",
-      "feed": "https://bair.berkeley.edu/blog/feed.xml",
-      "category": "研究机构",
-      "quality": 96,
-      "description": "伯克利 AI 研究实验室的前沿成果解析，涵盖机器人、学习与基础模型。",
-      "tags": [
-        "Academic",
-        "Robotics",
-        "ML"
-      ],
-      "status": "updated",
-      "posts_this_week": 4,
-      "latest_title": "Fantastic ML Discoveries and Where to Find Them",
-      "latest_url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-      "latest_date": "2026-12-05"
-    },
-    {
-      "name": "Allen AI",
-      "url": "https://allenai.org/blog",
-      "feed": "https://allenai.org/rss.xml",
-      "category": "研究机构",
-      "quality": 94,
-      "description": "开放模型、自然语言处理、科学 AI 和高质量数据研究。",
-      "tags": [
-        "Open Models",
-        "NLP",
-        "Science"
-      ],
-      "status": "updated",
-      "posts_this_week": 4,
-      "latest_title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
-      "latest_url": "https://allenai.org/blog/weather-downscaling",
-      "latest_date": "2026-12-07"
+      "latest_title": "What Happens When Hackers Get AI Agents",
+      "latest_url": "https://gradientflow.com/artex-unpacked/",
+      "latest_date": "2026-12-14"
     },
     {
       "name": "Google DeepMind",
@@ -160,10 +124,28 @@
         "Safety"
       ],
       "status": "updated",
-      "posts_this_week": 2,
-      "latest_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "latest_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "latest_date": "2026-12-01"
+      "posts_this_week": 4,
+      "latest_title": "Easing power grid congestion",
+      "latest_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "latest_date": "2026-12-11"
+    },
+    {
+      "name": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/",
+      "feed": "https://bair.berkeley.edu/blog/feed.xml",
+      "category": "研究机构",
+      "quality": 96,
+      "description": "伯克利 AI 研究实验室的前沿成果解析，涵盖机器人、学习与基础模型。",
+      "tags": [
+        "Academic",
+        "Robotics",
+        "ML"
+      ],
+      "status": "updated",
+      "posts_this_week": 3,
+      "latest_title": "BAIR at CDC 2026",
+      "latest_url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+      "latest_date": "2026-12-14"
     },
     {
       "name": "Interconnects",
@@ -179,9 +161,9 @@
       ],
       "status": "updated",
       "posts_this_week": 2,
-      "latest_title": "RSI's human factors",
-      "latest_url": "https://www.interconnects.ai/p/rsis-human-factors",
-      "latest_date": "2026-12-07"
+      "latest_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "latest_url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "latest_date": "2026-12-14"
     },
     {
       "name": "Google Research",
@@ -197,27 +179,63 @@
       ],
       "status": "updated",
       "posts_this_week": 2,
-      "latest_title": "Commitment tuning: Training reasoning models without annotated rationales",
-      "latest_url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-      "latest_date": "2026-12-04"
+      "latest_title": "10 years: From a landmark paper to one million AI eye screenings",
+      "latest_url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "latest_date": "2026-12-11"
     },
     {
-      "name": "Import AI",
-      "url": "https://jack-clark.net/",
-      "feed": "https://jack-clark.net/feed/",
-      "category": "产业与研究",
-      "quality": 94,
-      "description": "Jack Clark 的长期 AI 研究简报，连接论文、能力趋势与治理议题。",
+      "name": "Eugene Yan",
+      "url": "https://eugeneyan.com/",
+      "feed": "https://eugeneyan.com/rss/",
+      "category": "AI 工程",
+      "quality": 95,
+      "description": "推荐系统、LLM 应用与评测的实战总结，结构清晰且重视证据。",
       "tags": [
-        "Research",
-        "Policy",
-        "Trends"
+        "Evaluation",
+        "RecSys",
+        "LLM"
       ],
       "status": "updated",
       "posts_this_week": 1,
-      "latest_title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
-      "latest_url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
-      "latest_date": "2026-12-07"
+      "latest_title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+      "latest_url": "https://eugeneyan.com/speaking/neurips-2026",
+      "latest_date": "2026-12-12"
+    },
+    {
+      "name": "Ahead of AI",
+      "url": "https://magazine.sebastianraschka.com/",
+      "feed": "https://magazine.sebastianraschka.com/feed",
+      "category": "独立研究者",
+      "quality": 94,
+      "description": "Sebastian Raschka 对 LLM 训练、架构和实验结果的严谨拆解。",
+      "tags": [
+        "LLM",
+        "Training",
+        "Experiments"
+      ],
+      "status": "updated",
+      "posts_this_week": 1,
+      "latest_title": "How US and Chinese LLMs Build on Each Other",
+      "latest_url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "latest_date": "2026-12-12"
+    },
+    {
+      "name": "Allen AI",
+      "url": "https://allenai.org/blog",
+      "feed": "https://allenai.org/rss.xml",
+      "category": "研究机构",
+      "quality": 94,
+      "description": "开放模型、自然语言处理、科学 AI 和高质量数据研究。",
+      "tags": [
+        "Open Models",
+        "NLP",
+        "Science"
+      ],
+      "status": "updated",
+      "posts_this_week": 1,
+      "latest_title": "Training the next Olmo with Google Cloud TPUs",
+      "latest_url": "https://allenai.org/blog/google-cloud-neurips",
+      "latest_date": "2026-12-10"
     },
     {
       "name": "Lilian Weng",
@@ -256,22 +274,22 @@
       "latest_date": "2025-01-16"
     },
     {
-      "name": "Eugene Yan",
-      "url": "https://eugeneyan.com/",
-      "feed": "https://eugeneyan.com/rss/",
-      "category": "AI 工程",
-      "quality": 95,
-      "description": "推荐系统、LLM 应用与评测的实战总结，结构清晰且重视证据。",
+      "name": "Import AI",
+      "url": "https://jack-clark.net/",
+      "feed": "https://jack-clark.net/feed/",
+      "category": "产业与研究",
+      "quality": 94,
+      "description": "Jack Clark 的长期 AI 研究简报，连接论文、能力趋势与治理议题。",
       "tags": [
-        "Evaluation",
-        "RecSys",
-        "LLM"
+        "Research",
+        "Policy",
+        "Trends"
       ],
       "status": "quiet",
       "posts_this_week": 0,
-      "latest_title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
-      "latest_url": "https://eugeneyan.com/writing/public-evals",
-      "latest_date": "2026-11-22"
+      "latest_title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+      "latest_url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "latest_date": "2026-12-07"
     },
     {
       "name": "Jay Alammar",
@@ -290,24 +308,6 @@
       "latest_title": "Moving To Substack",
       "latest_url": "http://jalammar.github.io/moving_to_substack/",
       "latest_date": "2025-03-26"
-    },
-    {
-      "name": "Ahead of AI",
-      "url": "https://magazine.sebastianraschka.com/",
-      "feed": "https://magazine.sebastianraschka.com/feed",
-      "category": "独立研究者",
-      "quality": 94,
-      "description": "Sebastian Raschka 对 LLM 训练、架构和实验结果的严谨拆解。",
-      "tags": [
-        "LLM",
-        "Training",
-        "Experiments"
-      ],
-      "status": "quiet",
-      "posts_this_week": 0,
-      "latest_title": "Understanding Positional Embeddings in Modern LLMs",
-      "latest_url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-      "latest_date": "2026-11-15"
     },
     {
       "name": "AI Snake Oil",

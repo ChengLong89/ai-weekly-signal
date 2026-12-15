@@ -1,6 +1,12 @@
 {
   "weeks": [
     {
+      "week_id": "2026-W51",
+      "week_label": "2026 · 第 51 周",
+      "generated_at": "2026-12-15T11:58:33.720948+00:00",
+      "path": "data/archive/2026-W51.json"
+    },
+    {
       "week_id": "2026-W50",
       "week_label": "2026 · 第 50 周",
       "generated_at": "2026-12-08T04:18:19.478546+00:00",
