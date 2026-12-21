@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T11:58:56.255087+00:00",
+  "generated_at": "2026-12-21T22:34:14.730416+00:00",
   "window_days": 7,
-  "updated_count": 13,
+  "updated_count": 12,
   "blogs": [
     {
       "name": "Simon Willison",
@@ -16,10 +16,10 @@
         "Engineering"
       ],
       "status": "updated",
-      "posts_this_week": 23,
-      "latest_title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "latest_url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-      "latest_date": "2026-12-14"
+      "posts_this_week": 29,
+      "latest_title": "Datasette Files (Datasette Advent Day 21)",
+      "latest_url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "latest_date": "2026-12-21"
     },
     {
       "name": "OpenAI Research",
@@ -34,10 +34,10 @@
         "Safety"
       ],
       "status": "updated",
-      "posts_this_week": 17,
-      "latest_title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "latest_url": "https://openai.com/index/norad-tracks-santa-2026",
-      "latest_date": "2026-12-14"
+      "posts_this_week": 19,
+      "latest_title": "Introducing OpenAI Voyager",
+      "latest_url": "https://openai.com/index/voyager",
+      "latest_date": "2026-12-21"
     },
     {
       "name": "Hugging Face Blog",
@@ -52,28 +52,10 @@
         "Tools"
       ],
       "status": "updated",
-      "posts_this_week": 11,
-      "latest_title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "latest_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "latest_date": "2026-12-14"
-    },
-    {
-      "name": "NVIDIA Technical Blog",
-      "url": "https://developer.nvidia.com/blog/",
-      "feed": "https://developer.nvidia.com/blog/feed/",
-      "category": "AI 工程",
-      "quality": 90,
-      "description": "GPU、推理、训练优化和加速计算的深度技术实践。",
-      "tags": [
-        "GPU",
-        "Inference",
-        "Performance"
-      ],
-      "status": "updated",
-      "posts_this_week": 10,
-      "latest_title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
-      "latest_url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
-      "latest_date": "2026-12-14"
+      "posts_this_week": 13,
+      "latest_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "latest_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "latest_date": "2026-12-21"
     },
     {
       "name": "Latent Space",
@@ -88,28 +70,28 @@
         "Infra"
       ],
       "status": "updated",
-      "posts_this_week": 9,
-      "latest_title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-      "latest_url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-      "latest_date": "2026-12-15"
+      "posts_this_week": 13,
+      "latest_title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "latest_url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "latest_date": "2026-12-21"
     },
     {
-      "name": "Gradient Flow",
-      "url": "https://gradientflow.com/",
-      "feed": "https://gradientflow.com/feed/",
-      "category": "产业与研究",
-      "quality": 88,
-      "description": "AI、数据与软件系统的研究型产业分析和专家访谈。",
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "category": "AI 工程",
+      "quality": 90,
+      "description": "GPU、推理、训练优化和加速计算的深度技术实践。",
       "tags": [
-        "Data",
-        "Enterprise",
-        "Research"
+        "GPU",
+        "Inference",
+        "Performance"
       ],
       "status": "updated",
-      "posts_this_week": 5,
-      "latest_title": "What Happens When Hackers Get AI Agents",
-      "latest_url": "https://gradientflow.com/artex-unpacked/",
-      "latest_date": "2026-12-14"
+      "posts_this_week": 11,
+      "latest_title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "latest_url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "latest_date": "2026-12-18"
     },
     {
       "name": "Google DeepMind",
@@ -124,28 +106,46 @@
         "Safety"
       ],
       "status": "updated",
-      "posts_this_week": 4,
-      "latest_title": "Easing power grid congestion",
-      "latest_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "latest_date": "2026-12-11"
+      "posts_this_week": 5,
+      "latest_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "latest_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "latest_date": "2026-12-16"
     },
     {
-      "name": "BAIR Blog",
-      "url": "https://bair.berkeley.edu/blog/",
-      "feed": "https://bair.berkeley.edu/blog/feed.xml",
+      "name": "Google Research",
+      "url": "https://research.google/blog/",
+      "feed": "https://research.google/blog/rss/",
       "category": "研究机构",
-      "quality": 96,
-      "description": "伯克利 AI 研究实验室的前沿成果解析，涵盖机器人、学习与基础模型。",
+      "quality": 95,
+      "description": "Google 跨机器学习、科学、系统与人机交互的研究成果。",
       "tags": [
-        "Academic",
-        "Robotics",
-        "ML"
+        "Research",
+        "Science",
+        "Systems"
       ],
       "status": "updated",
-      "posts_this_week": 3,
-      "latest_title": "BAIR at CDC 2026",
-      "latest_url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
-      "latest_date": "2026-12-14"
+      "posts_this_week": 5,
+      "latest_title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "latest_url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "latest_date": "2026-12-18"
+    },
+    {
+      "name": "Gradient Flow",
+      "url": "https://gradientflow.com/",
+      "feed": "https://gradientflow.com/feed/",
+      "category": "产业与研究",
+      "quality": 88,
+      "description": "AI、数据与软件系统的研究型产业分析和专家访谈。",
+      "tags": [
+        "Data",
+        "Enterprise",
+        "Research"
+      ],
+      "status": "updated",
+      "posts_this_week": 4,
+      "latest_title": "What Becomes Worth Verifying When Proofs Get Cheaper?",
+      "latest_url": "https://gradientflow.com/what-software-is-worth-verifying/",
+      "latest_date": "2026-12-21"
     },
     {
       "name": "Interconnects",
@@ -161,45 +161,9 @@
       ],
       "status": "updated",
       "posts_this_week": 2,
-      "latest_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
-      "latest_url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-      "latest_date": "2026-12-14"
-    },
-    {
-      "name": "Google Research",
-      "url": "https://research.google/blog/",
-      "feed": "https://research.google/blog/rss/",
-      "category": "研究机构",
-      "quality": 95,
-      "description": "Google 跨机器学习、科学、系统与人机交互的研究成果。",
-      "tags": [
-        "Research",
-        "Science",
-        "Systems"
-      ],
-      "status": "updated",
-      "posts_this_week": 2,
-      "latest_title": "10 years: From a landmark paper to one million AI eye screenings",
-      "latest_url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-      "latest_date": "2026-12-11"
-    },
-    {
-      "name": "Eugene Yan",
-      "url": "https://eugeneyan.com/",
-      "feed": "https://eugeneyan.com/rss/",
-      "category": "AI 工程",
-      "quality": 95,
-      "description": "推荐系统、LLM 应用与评测的实战总结，结构清晰且重视证据。",
-      "tags": [
-        "Evaluation",
-        "RecSys",
-        "LLM"
-      ],
-      "status": "updated",
-      "posts_this_week": 1,
-      "latest_title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
-      "latest_url": "https://eugeneyan.com/speaking/neurips-2026",
-      "latest_date": "2026-12-12"
+      "latest_title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "latest_url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "latest_date": "2026-12-19"
     },
     {
       "name": "Ahead of AI",
@@ -215,9 +179,9 @@
       ],
       "status": "updated",
       "posts_this_week": 1,
-      "latest_title": "How US and Chinese LLMs Build on Each Other",
-      "latest_url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-      "latest_date": "2026-12-12"
+      "latest_title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "latest_url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "latest_date": "2026-12-19"
     },
     {
       "name": "Allen AI",
@@ -233,9 +197,27 @@
       ],
       "status": "updated",
       "posts_this_week": 1,
-      "latest_title": "Training the next Olmo with Google Cloud TPUs",
-      "latest_url": "https://allenai.org/blog/google-cloud-neurips",
-      "latest_date": "2026-12-10"
+      "latest_title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "latest_url": "https://allenai.org/blog/molmo3-vllm",
+      "latest_date": "2026-12-17"
+    },
+    {
+      "name": "One Useful Thing",
+      "url": "https://www.oneusefulthing.org/",
+      "feed": "https://www.oneusefulthing.org/feed",
+      "category": "应用与思考",
+      "quality": 90,
+      "description": "Ethan Mollick 以实验和案例研究 AI 对工作、教育与组织的真实影响。",
+      "tags": [
+        "Work",
+        "Education",
+        "Adoption"
+      ],
+      "status": "updated",
+      "posts_this_week": 1,
+      "latest_title": "Machines I Built in My Sleep",
+      "latest_url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "latest_date": "2026-12-21"
     },
     {
       "name": "Lilian Weng",
@@ -272,6 +254,42 @@
       "latest_title": "Common pitfalls when building generative AI applications",
       "latest_url": "https://huyenchip.com//2025/01/16/ai-engineering-pitfalls.html",
       "latest_date": "2025-01-16"
+    },
+    {
+      "name": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/",
+      "feed": "https://bair.berkeley.edu/blog/feed.xml",
+      "category": "研究机构",
+      "quality": 96,
+      "description": "伯克利 AI 研究实验室的前沿成果解析，涵盖机器人、学习与基础模型。",
+      "tags": [
+        "Academic",
+        "Robotics",
+        "ML"
+      ],
+      "status": "quiet",
+      "posts_this_week": 0,
+      "latest_title": "BAIR at CDC 2026",
+      "latest_url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+      "latest_date": "2026-12-14"
+    },
+    {
+      "name": "Eugene Yan",
+      "url": "https://eugeneyan.com/",
+      "feed": "https://eugeneyan.com/rss/",
+      "category": "AI 工程",
+      "quality": 95,
+      "description": "推荐系统、LLM 应用与评测的实战总结，结构清晰且重视证据。",
+      "tags": [
+        "Evaluation",
+        "RecSys",
+        "LLM"
+      ],
+      "status": "quiet",
+      "posts_this_week": 0,
+      "latest_title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+      "latest_url": "https://eugeneyan.com/speaking/neurips-2026",
+      "latest_date": "2026-12-12"
     },
     {
       "name": "Import AI",
@@ -344,24 +362,6 @@
       "latest_title": "After Orthogonality: Virtue-Ethical Agency and AI Alignment",
       "latest_url": "https://thegradient.pub/virtue-ethics-ai-alignment/",
       "latest_date": "2026-02-18"
-    },
-    {
-      "name": "One Useful Thing",
-      "url": "https://www.oneusefulthing.org/",
-      "feed": "https://www.oneusefulthing.org/feed",
-      "category": "应用与思考",
-      "quality": 90,
-      "description": "Ethan Mollick 以实验和案例研究 AI 对工作、教育与组织的真实影响。",
-      "tags": [
-        "Work",
-        "Education",
-        "Adoption"
-      ],
-      "status": "quiet",
-      "posts_this_week": 0,
-      "latest_title": "The Organizational AI Gap",
-      "latest_url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-      "latest_date": "2026-11-30"
     }
   ]
 }
