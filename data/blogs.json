@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T22:34:14.730416+00:00",
+  "generated_at": "2026-12-29T00:09:45.983647+00:00",
   "window_days": 7,
-  "updated_count": 12,
+  "updated_count": 7,
   "blogs": [
     {
       "name": "Simon Willison",
@@ -16,46 +16,10 @@
         "Engineering"
       ],
       "status": "updated",
-      "posts_this_week": 29,
-      "latest_title": "Datasette Files (Datasette Advent Day 21)",
-      "latest_url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "latest_date": "2026-12-21"
-    },
-    {
-      "name": "OpenAI Research",
-      "url": "https://openai.com/research/",
-      "feed": "https://openai.com/news/rss.xml",
-      "category": "前沿实验室",
-      "quality": 97,
-      "description": "模型能力、训练、评测、安全和应用研究的一手发布。",
-      "tags": [
-        "Frontier",
-        "Models",
-        "Safety"
-      ],
-      "status": "updated",
-      "posts_this_week": 19,
-      "latest_title": "Introducing OpenAI Voyager",
-      "latest_url": "https://openai.com/index/voyager",
-      "latest_date": "2026-12-21"
-    },
-    {
-      "name": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog",
-      "feed": "https://huggingface.co/blog/feed.xml",
-      "category": "开源生态",
-      "quality": 94,
-      "description": "开源模型、数据集、推理优化和社区研究的高频技术文章。",
-      "tags": [
-        "Open Source",
-        "Models",
-        "Tools"
-      ],
-      "status": "updated",
-      "posts_this_week": 13,
-      "latest_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "latest_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "latest_date": "2026-12-21"
+      "posts_this_week": 14,
+      "latest_title": "Publishing Git repos with a static site generator",
+      "latest_url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "latest_date": "2026-12-27"
     },
     {
       "name": "Latent Space",
@@ -70,64 +34,28 @@
         "Infra"
       ],
       "status": "updated",
-      "posts_this_week": 13,
-      "latest_title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-      "latest_url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-      "latest_date": "2026-12-21"
+      "posts_this_week": 7,
+      "latest_title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "latest_url": "https://latent.space/p/ai-media-2026/",
+      "latest_date": "2026-12-28"
     },
     {
-      "name": "NVIDIA Technical Blog",
-      "url": "https://developer.nvidia.com/blog/",
-      "feed": "https://developer.nvidia.com/blog/feed/",
-      "category": "AI 工程",
-      "quality": 90,
-      "description": "GPU、推理、训练优化和加速计算的深度技术实践。",
-      "tags": [
-        "GPU",
-        "Inference",
-        "Performance"
-      ],
-      "status": "updated",
-      "posts_this_week": 11,
-      "latest_title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-      "latest_url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
-      "latest_date": "2026-12-18"
-    },
-    {
-      "name": "Google DeepMind",
-      "url": "https://deepmind.google/discover/blog/",
-      "feed": "https://deepmind.google/blog/rss.xml",
+      "name": "OpenAI Research",
+      "url": "https://openai.com/research/",
+      "feed": "https://openai.com/news/rss.xml",
       "category": "前沿实验室",
-      "quality": 98,
-      "description": "前沿模型、强化学习、科学智能和 AI 安全研究的官方发布。",
+      "quality": 97,
+      "description": "模型能力、训练、评测、安全和应用研究的一手发布。",
       "tags": [
         "Frontier",
-        "Science",
+        "Models",
         "Safety"
       ],
       "status": "updated",
-      "posts_this_week": 5,
-      "latest_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "latest_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "latest_date": "2026-12-16"
-    },
-    {
-      "name": "Google Research",
-      "url": "https://research.google/blog/",
-      "feed": "https://research.google/blog/rss/",
-      "category": "研究机构",
-      "quality": 95,
-      "description": "Google 跨机器学习、科学、系统与人机交互的研究成果。",
-      "tags": [
-        "Research",
-        "Science",
-        "Systems"
-      ],
-      "status": "updated",
-      "posts_this_week": 5,
-      "latest_title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-      "latest_url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-      "latest_date": "2026-12-18"
+      "posts_this_week": 4,
+      "latest_title": "Animating worlds",
+      "latest_url": "https://openai.com/index/animating-worlds",
+      "latest_date": "2026-12-23"
     },
     {
       "name": "Gradient Flow",
@@ -142,82 +70,64 @@
         "Research"
       ],
       "status": "updated",
-      "posts_this_week": 4,
-      "latest_title": "What Becomes Worth Verifying When Proofs Get Cheaper?",
-      "latest_url": "https://gradientflow.com/what-software-is-worth-verifying/",
-      "latest_date": "2026-12-21"
+      "posts_this_week": 3,
+      "latest_title": "Why Some Work Is Easier for AI Than We Think",
+      "latest_url": "https://gradientflow.com/why-some-work-is-easier-for-ai-than-we-think/",
+      "latest_date": "2026-12-23"
     },
     {
-      "name": "Interconnects",
-      "url": "https://www.interconnects.ai/",
-      "feed": "https://www.interconnects.ai/feed",
-      "category": "产业与研究",
-      "quality": 95,
-      "description": "Nathan Lambert 对开源模型、训练方法与前沿实验室动态的深度分析。",
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/discover/blog/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "category": "前沿实验室",
+      "quality": 98,
+      "description": "前沿模型、强化学习、科学智能和 AI 安全研究的官方发布。",
       "tags": [
-        "Open Models",
-        "Training",
-        "Policy"
+        "Frontier",
+        "Science",
+        "Safety"
       ],
       "status": "updated",
       "posts_this_week": 2,
-      "latest_title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-      "latest_url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "latest_date": "2026-12-19"
+      "latest_title": "Dedicated cryptanalysis safeguards for Gemini",
+      "latest_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "latest_date": "2026-12-27"
     },
     {
-      "name": "Ahead of AI",
-      "url": "https://magazine.sebastianraschka.com/",
-      "feed": "https://magazine.sebastianraschka.com/feed",
-      "category": "独立研究者",
-      "quality": 94,
-      "description": "Sebastian Raschka 对 LLM 训练、架构和实验结果的严谨拆解。",
-      "tags": [
-        "LLM",
-        "Training",
-        "Experiments"
-      ],
-      "status": "updated",
-      "posts_this_week": 1,
-      "latest_title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-      "latest_url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-      "latest_date": "2026-12-19"
-    },
-    {
-      "name": "Allen AI",
-      "url": "https://allenai.org/blog",
-      "feed": "https://allenai.org/rss.xml",
+      "name": "Google Research",
+      "url": "https://research.google/blog/",
+      "feed": "https://research.google/blog/rss/",
       "category": "研究机构",
-      "quality": 94,
-      "description": "开放模型、自然语言处理、科学 AI 和高质量数据研究。",
+      "quality": 95,
+      "description": "Google 跨机器学习、科学、系统与人机交互的研究成果。",
       "tags": [
-        "Open Models",
-        "NLP",
-        "Science"
+        "Research",
+        "Science",
+        "Systems"
       ],
       "status": "updated",
-      "posts_this_week": 1,
-      "latest_title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "latest_url": "https://allenai.org/blog/molmo3-vllm",
-      "latest_date": "2026-12-17"
+      "posts_this_week": 2,
+      "latest_title": "Transforming raw NMR spectra into precise molecular structures",
+      "latest_url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "latest_date": "2026-12-23"
     },
     {
-      "name": "One Useful Thing",
-      "url": "https://www.oneusefulthing.org/",
-      "feed": "https://www.oneusefulthing.org/feed",
-      "category": "应用与思考",
-      "quality": 90,
-      "description": "Ethan Mollick 以实验和案例研究 AI 对工作、教育与组织的真实影响。",
+      "name": "Eugene Yan",
+      "url": "https://eugeneyan.com/",
+      "feed": "https://eugeneyan.com/rss/",
+      "category": "AI 工程",
+      "quality": 95,
+      "description": "推荐系统、LLM 应用与评测的实战总结，结构清晰且重视证据。",
       "tags": [
-        "Work",
-        "Education",
-        "Adoption"
+        "Evaluation",
+        "RecSys",
+        "LLM"
       ],
       "status": "updated",
       "posts_this_week": 1,
-      "latest_title": "Machines I Built in My Sleep",
-      "latest_url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-      "latest_date": "2026-12-21"
+      "latest_title": "2026 Year in Review",
+      "latest_url": "https://eugeneyan.com/writing/2026-review",
+      "latest_date": "2026-12-26"
     },
     {
       "name": "Lilian Weng",
@@ -269,27 +179,27 @@
       ],
       "status": "quiet",
       "posts_this_week": 0,
-      "latest_title": "BAIR at CDC 2026",
-      "latest_url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
-      "latest_date": "2026-12-14"
+      "latest_title": "Hardening Neural Networks for Space",
+      "latest_url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "latest_date": "2026-12-21"
     },
     {
-      "name": "Eugene Yan",
-      "url": "https://eugeneyan.com/",
-      "feed": "https://eugeneyan.com/rss/",
-      "category": "AI 工程",
+      "name": "Interconnects",
+      "url": "https://www.interconnects.ai/",
+      "feed": "https://www.interconnects.ai/feed",
+      "category": "产业与研究",
       "quality": 95,
-      "description": "推荐系统、LLM 应用与评测的实战总结，结构清晰且重视证据。",
+      "description": "Nathan Lambert 对开源模型、训练方法与前沿实验室动态的深度分析。",
       "tags": [
-        "Evaluation",
-        "RecSys",
-        "LLM"
+        "Open Models",
+        "Training",
+        "Policy"
       ],
       "status": "quiet",
       "posts_this_week": 0,
-      "latest_title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
-      "latest_url": "https://eugeneyan.com/speaking/neurips-2026",
-      "latest_date": "2026-12-12"
+      "latest_title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "latest_url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "latest_date": "2026-12-19"
     },
     {
       "name": "Import AI",
@@ -328,6 +238,60 @@
       "latest_date": "2025-03-26"
     },
     {
+      "name": "Ahead of AI",
+      "url": "https://magazine.sebastianraschka.com/",
+      "feed": "https://magazine.sebastianraschka.com/feed",
+      "category": "独立研究者",
+      "quality": 94,
+      "description": "Sebastian Raschka 对 LLM 训练、架构和实验结果的严谨拆解。",
+      "tags": [
+        "LLM",
+        "Training",
+        "Experiments"
+      ],
+      "status": "quiet",
+      "posts_this_week": 0,
+      "latest_title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "latest_url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "latest_date": "2026-12-21"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "feed": "https://huggingface.co/blog/feed.xml",
+      "category": "开源生态",
+      "quality": 94,
+      "description": "开源模型、数据集、推理优化和社区研究的高频技术文章。",
+      "tags": [
+        "Open Source",
+        "Models",
+        "Tools"
+      ],
+      "status": "quiet",
+      "posts_this_week": 0,
+      "latest_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "latest_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "latest_date": "2026-12-21"
+    },
+    {
+      "name": "Allen AI",
+      "url": "https://allenai.org/blog",
+      "feed": "https://allenai.org/rss.xml",
+      "category": "研究机构",
+      "quality": 94,
+      "description": "开放模型、自然语言处理、科学 AI 和高质量数据研究。",
+      "tags": [
+        "Open Models",
+        "NLP",
+        "Science"
+      ],
+      "status": "quiet",
+      "posts_this_week": 0,
+      "latest_title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "latest_url": "https://allenai.org/blog/molmo3-vllm",
+      "latest_date": "2026-12-17"
+    },
+    {
       "name": "AI Snake Oil",
       "url": "https://www.aisnakeoil.com/",
       "feed": "https://www.aisnakeoil.com/feed",
@@ -362,6 +326,42 @@
       "latest_title": "After Orthogonality: Virtue-Ethical Agency and AI Alignment",
       "latest_url": "https://thegradient.pub/virtue-ethics-ai-alignment/",
       "latest_date": "2026-02-18"
+    },
+    {
+      "name": "One Useful Thing",
+      "url": "https://www.oneusefulthing.org/",
+      "feed": "https://www.oneusefulthing.org/feed",
+      "category": "应用与思考",
+      "quality": 90,
+      "description": "Ethan Mollick 以实验和案例研究 AI 对工作、教育与组织的真实影响。",
+      "tags": [
+        "Work",
+        "Education",
+        "Adoption"
+      ],
+      "status": "quiet",
+      "posts_this_week": 0,
+      "latest_title": "Machines I Built in My Sleep",
+      "latest_url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "latest_date": "2026-12-21"
+    },
+    {
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "category": "AI 工程",
+      "quality": 90,
+      "description": "GPU、推理、训练优化和加速计算的深度技术实践。",
+      "tags": [
+        "GPU",
+        "Inference",
+        "Performance"
+      ],
+      "status": "quiet",
+      "posts_this_week": 0,
+      "latest_title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "latest_url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "latest_date": "2026-12-18"
     }
   ]
 }
